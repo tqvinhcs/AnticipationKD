@@ -1,7 +1,7 @@
 # Knowledge Distillation for Human Action Anticipation
-The implementation of attentional distillation loss for human action anticipation *[section 2.2](https://arxiv.org/pdf/1904.04868)*
+The implementation of attentional distillation loss for human action anticipation (*[paper](https://arxiv.org/pdf/1904.04868)*)
 
-For example, run the following command:
+For visualized example, run the following command:
 
 ```
 python main.py
