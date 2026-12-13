@@ -1,6 +1,18 @@
 # Knowledge Distillation for Human Action Anticipation
 The implementation of attentional distillation loss between a anticipation feature maps (student) and recognition feature maps (teacher) for human action anticipation (*[paper](https://arxiv.org/pdf/1904.04868)*)
 
+Example usage:
+
+```
+# Batch=4, Channels=512, Temporal=4, Height=7, Width=7 (e.g., I3D MaxPool3d_4a_3x3)
+student_features = torch.randn(4, 512, 4, 7, 7, requires_grad=True)
+teacher_features = torch.randn(4, 512, 4, 7, 7)
+
+criterion = AttentionalDistillationLoss()
+loss = criterion(student_features, teacher_features)
+loss.backward()
+```
+
 For a visualized example, run the following command:
 
 ```
