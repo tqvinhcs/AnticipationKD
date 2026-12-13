@@ -7,6 +7,12 @@ For example, run the following command:
 python main.py
 ```
 
+The outputs should yield near-zero loss values.
+
+![visualisation](images/student_features.png)
+
+![visualisation](images/teacher_features.png)
+
 ### References
 
 If you find this code useful or use the extracted features, please consider citing:
