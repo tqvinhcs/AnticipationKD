@@ -49,7 +49,7 @@ def save_feature_maps(tensor, title, save_path, batch_idx=0):
 
 # --- Visualization ---
 def main():
-    # 1. Define dimensions: (Batch, Channels, Time, Height, Width)
+    # Step 1. Define dimensions: (Batch, Channels, Time, Height, Width)
     B, C, T, H, W = 1, 3, 4, 7, 7
 
     # Initialize two feature maps with low-level background noise
@@ -63,7 +63,7 @@ def main():
     # student_features = torch.ones(B, C, T, H, W)
     # teacher_features = torch.ones(B, C, T, H, W)
 
-    # 2. Create a shared activation pattern (e.g., a 3-channel, 2-frame, 3x3 spatial patch)
+    # Step 2. Create a shared activation pattern (e.g., a 3-channel, 2-frame, 3x3 spatial patch)
     # This represents the "similar feature" detected in both videos
     shared_activation = torch.tensor([
         [
@@ -79,14 +79,14 @@ def main():
     # Repeat across all 3 channels and slightly scale for each channel
     shared_activation = shared_activation.repeat(C, 1, 1, 1) * torch.tensor([1.0, 0.8, 1.2]).view(C, 1, 1, 1)
 
-    # 3. Place the activation at DIFFERENT locations in each feature map
+    # Step 3. Place the activation at DIFFERENT locations in each feature map
     # Location 1: Early frames (0:2), top-left corner (0:3, 0:3)
     student_features[0, :, 0:2, 0:3, 0:3] = shared_activation
 
     # Location 2: Later frames (2:4), bottom-right corner (4:7, 4:7)
     teacher_features[0, :, 2:4, 4:7, 4:7] = shared_activation
 
-    # 2. Visualize both tensors
+    # Visualize both tensors
     save_feature_maps(
         student_features,
         "Student Feature Maps (B=0)",
@@ -98,7 +98,7 @@ def main():
         "images/teacher_features.png",
     )
 
-    # 4. Verify shapes and inspect slices
+    # Step 4. Verify shapes and inspect slices
     print("Feature Map 1 shape:", student_features.shape)
     print("Feature Map 2 shape:", teacher_features.shape)
 
