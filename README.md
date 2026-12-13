@@ -1,7 +1,7 @@
 # Knowledge Distillation for Human Action Anticipation
-The implementation of attentional distillation loss for human action anticipation (*[paper](https://arxiv.org/pdf/1904.04868)*)
+The implementation of attentional distillation loss between a anticipation feature maps (student) and recognition feature maps (teacher) for human action anticipation (*[paper](https://arxiv.org/pdf/1904.04868)*)
 
-For visualized example, run the following command:
+For a visualized example, run the following command:
 
 ```
 python main.py
