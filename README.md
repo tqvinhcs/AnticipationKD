@@ -1,13 +1,19 @@
 # Knowledge Distillation for Human Action Anticipation
 The implementation of attentional distillation loss for human action anticipation *[section 2.2](https://arxiv.org/pdf/1904.04868)*
 
+For example, run the following command:
+
+```
+python main.py
+```
+
 ### References
 
 If you find this code useful or use the extracted features, please consider citing:
 
 ```
 @inproceedings{Tran-et-al-ICIP21,
-  author    = {Tran, Vinh Wang, Yang,  Zhang, Zekun and and Hoai, Minh},
+  author    = {Tran, Vinh and Wang, Yang and Zhang, Zekun and and Hoai, Minh},
   booktitle = {IEEE International Conference on Image Processing (ICIP)},
   title     = {Knowledge Distillation for Human Action Anticipation},
   month     = {October},
