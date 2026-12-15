@@ -7,6 +7,7 @@
 
 The implementation of attentional distillation loss between a anticipation feature maps (student) and recognition feature maps (teacher) for human action anticipation.
 
+## Usage
 Example usage:
 
 ```
@@ -19,6 +20,7 @@ loss = criterion(student_features, teacher_features)
 loss.backward()
 ```
 
+## Visualization
 
 - For a visualized example on 3D feature maps, run the following command:
 
@@ -41,13 +43,31 @@ python main_1d.py
 
 ![visualisation](images/1d_distilled_features.png)
 
-Aligned features on A:
+<div align="center">
+  
+Original feature maps for student (top) and teacher (bottom)
+
+</div>
+
+
 
 ![visualisation](images/1d_alignedA_features.png)
 
-Aligned features on R:
+<div align="center">
+  
+Aligned features on student
+
+</div>
+
+
 
 ![visualisation](images/1d_alignedR_features.png)
+
+<div align="center">
+  
+Aligned features on teacher
+
+</div>
 
 ### References
 
