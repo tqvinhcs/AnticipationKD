@@ -13,7 +13,7 @@ loss = criterion(student_features, teacher_features)
 loss.backward()
 ```
 
-For a visualized example, run the following command:
+For a visualized example on 3D feature maps, run the following command:
 
 ```
 python main.py
@@ -24,6 +24,11 @@ The outputs should yield near-zero loss values.
 ![visualisation](images/student_features.png)
 
 ![visualisation](images/teacher_features.png)
+
+
+For 1d example, use the main_temporal() function in the main.py
+
+![visualisation](images/1d_distilled_features.png)
 
 ### References
 
