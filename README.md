@@ -26,7 +26,7 @@ The outputs should yield near-zero loss values.
 ![visualisation](images/teacher_features.png)
 
 
-For 1d example, use the main_temporal() function in the main.py
+For a visualized example on 1D temporal feature, use the main_temporal() function in the main.py
 
 ![visualisation](images/1d_distilled_features.png)
 
