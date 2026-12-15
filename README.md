@@ -33,9 +33,21 @@ python main.py
 ![visualisation](images/teacher_features.png)
 
 
-- For a visualized example on 1D temporal feature, use the main_temporal() function in the main.py
+- For a visualized example on 1D temporal feature maps, run the following command:
+
+```
+python main_1d.py
+```
 
 ![visualisation](images/1d_distilled_features.png)
+
+Aligned features on A:
+
+![visualisation](images/1d_alignedA_features.png)
+
+Aligned features on R:
+
+![visualisation](images/1d_alignedR_features.png)
 
 ### References
 
