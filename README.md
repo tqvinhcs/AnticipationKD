@@ -1,5 +1,11 @@
 # Knowledge Distillation for Human Action Anticipation
-The implementation of attentional distillation loss between a anticipation feature maps (student) and recognition feature maps (teacher) for human action anticipation (*[paper](https://arxiv.org/pdf/1904.04868)*)
+<div align="center">
+  
+*[Project page](https://tqvinhcs.github.io/web/ActionAnt/)* | *[paper](https://arxiv.org/pdf/1904.04868)*
+
+</div>
+
+The implementation of attentional distillation loss between a anticipation feature maps (student) and recognition feature maps (teacher) for human action anticipation.
 
 Example usage:
 
@@ -13,20 +19,21 @@ loss = criterion(student_features, teacher_features)
 loss.backward()
 ```
 
-For a visualized example on 3D feature maps, run the following command:
+
+- For a visualized example on 3D feature maps, run the following command:
 
 ```
 python main.py
 ```
 
-The outputs should yield near-zero loss values.
+- The outputs should yield near-zero loss values.
 
 ![visualisation](images/student_features.png)
 
 ![visualisation](images/teacher_features.png)
 
 
-For a visualized example on 1D temporal feature, use the main_temporal() function in the main.py
+- For a visualized example on 1D temporal feature, use the main_temporal() function in the main.py
 
 ![visualisation](images/1d_distilled_features.png)
 
